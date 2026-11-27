@@ -1,0 +1,9 @@
+---
+title: Hybrid RAG and Evaluation Engine
+emoji: "🔎"
+colorFrom: indigo
+colorTo: blue
+sdk: docker
+app_port: 8080
+license: mit
+---

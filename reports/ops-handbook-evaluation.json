@@ -1,0 +1,140 @@
+{
+  "offline": {
+    "reference_token_f1": 1.0,
+    "citation_validity": 1.0,
+    "unsupported_claims": 0.0,
+    "abstained": 0.1111111111111111
+  },
+  "rows": [
+    {
+      "question_id": "d01",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d02",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d03",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d04",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d05",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d06",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d07",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d08",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d09",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d10",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d11",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d12",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d13",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d14",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d15",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d16",
+      "reference_token_f1": 1.0,
+      "citation_validity": 1.0,
+      "unsupported_claims": 0,
+      "abstained": false
+    },
+    {
+      "question_id": "d17",
+      "reference_token_f1": null,
+      "citation_validity": null,
+      "unsupported_claims": 0,
+      "abstained": true
+    },
+    {
+      "question_id": "d18",
+      "reference_token_f1": null,
+      "citation_validity": null,
+      "unsupported_claims": 0,
+      "abstained": true
+    }
+  ],
+  "ragas": null,
+  "judge_status": "disabled",
+  "dataset": "ops-handbook",
+  "created_at": "2026-11-26T18:56:15.416633+00:00"
+}

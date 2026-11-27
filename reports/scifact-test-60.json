@@ -1,0 +1,4176 @@
+{
+  "id": "705af501fe3d",
+  "created_at": "2026-11-26T18:58:28.910911+00:00",
+  "dataset": "scifact-test-60",
+  "unit": "document",
+  "index_sha256": "372b84429ff2de58795ab1310a859f516d840e7ede10f7cf93476811e14884a2",
+  "question_sha256": "432dd82c9c10e1ebd717dba467da20132ab8c99d752a48fa5becf5e18f5c5172",
+  "queries": 60,
+  "judged_queries": 60,
+  "top_k": 5,
+  "documents": 500,
+  "chunks": 932,
+  "environment": {
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "processor": "",
+    "logical_cpu": 3,
+    "thread_limit": 2,
+    "device": "cpu",
+    "vector_store": "local",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "reranker_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "candidates": 24,
+    "rerank_min_score": -8.0,
+    "batch_size": 24,
+    "generation": "disabled",
+    "generation_model": null,
+    "ragas_judge": null
+  },
+  "resources": {
+    "warm_rss_mib": 756.921875,
+    "peak_rss_mib": 919.91796875
+  },
+  "strategies": [
+    {
+      "strategy": "bm25",
+      "label": "BM25",
+      "precision": 0.19333333333333336,
+      "recall": 0.8527777777777777,
+      "mrr": 0.7916666666666666,
+      "ndcg": 0.801365964900728,
+      "retrieval_ms": 5.888697250005255,
+      "e2e_ms": null,
+      "rss_mib": 764.8534505208333,
+      "reference_token_f1": null,
+      "citation_validity": null,
+      "unsupported_claims": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "abstained": null,
+      "abstention_correct": null,
+      "fallback": null,
+      "retrieval_ms_p50": 5.52518200004215,
+      "retrieval_ms_p95": 10.038632749945009,
+      "e2e_ms_p50": null,
+      "e2e_ms_p95": null,
+      "stage_rss_max_mib": 767.2265625,
+      "evaluation": null
+    },
+    {
+      "strategy": "vector",
+      "label": "Vector",
+      "precision": 0.18333333333333332,
+      "recall": 0.8333333333333334,
+      "mrr": 0.7930555555555556,
+      "ndcg": 0.7982941934579131,
+      "retrieval_ms": 36.17090076668319,
+      "e2e_ms": null,
+      "rss_mib": 764.8157552083334,
+      "reference_token_f1": null,
+      "citation_validity": null,
+      "unsupported_claims": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "abstained": null,
+      "abstention_correct": null,
+      "fallback": null,
+      "retrieval_ms_p50": 29.567656000040188,
+      "retrieval_ms_p95": 74.24649439997201,
+      "e2e_ms_p50": null,
+      "e2e_ms_p95": null,
+      "stage_rss_max_mib": 767.2265625,
+      "evaluation": null
+    },
+    {
+      "strategy": "hybrid",
+      "label": "Hybrid",
+      "precision": 0.2,
+      "recall": 0.8861111111111111,
+      "mrr": 0.8152777777777778,
+      "ndcg": 0.830000590336661,
+      "retrieval_ms": 37.2662198666679,
+      "e2e_ms": null,
+      "rss_mib": 764.7927734375,
+      "reference_token_f1": null,
+      "citation_validity": null,
+      "unsupported_claims": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "abstained": null,
+      "abstention_correct": null,
+      "fallback": null,
+      "retrieval_ms_p50": 33.98316300001625,
+      "retrieval_ms_p95": 69.74713114998393,
+      "e2e_ms_p50": null,
+      "e2e_ms_p95": null,
+      "stage_rss_max_mib": 767.2265625,
+      "evaluation": null
+    },
+    {
+      "strategy": "hybrid_rerank",
+      "label": "Hybrid + rerank",
+      "precision": 0.2,
+      "recall": 0.875,
+      "mrr": 0.8291666666666667,
+      "ndcg": 0.8384317610511206,
+      "retrieval_ms": 1270.951550533323,
+      "e2e_ms": null,
+      "rss_mib": 764.6814453125,
+      "reference_token_f1": null,
+      "citation_validity": null,
+      "unsupported_claims": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "abstained": null,
+      "abstention_correct": null,
+      "fallback": null,
+      "retrieval_ms_p50": 1033.3920775000252,
+      "retrieval_ms_p95": 1864.2125131499902,
+      "e2e_ms_p50": null,
+      "e2e_ms_p95": null,
+      "stage_rss_max_mib": 767.2265625,
+      "evaluation": null
+    }
+  ],
+  "rows": {
+    "bm25": [
+      {
+        "question_id": "1",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 1.2275869999029965,
+        "e2e_ms": null,
+        "rss_mib": 756.94140625,
+        "returned": 5,
+        "ranking": [
+          "4465608",
+          "38037690",
+          "1259280",
+          "4459491",
+          "3845894"
+        ]
+      },
+      {
+        "question_id": "1021",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 8.123082999873077,
+        "e2e_ms": null,
+        "rss_mib": 764.203125,
+        "returned": 5,
+        "ranking": [
+          "9433958",
+          "12885341",
+          "46202852"
+        ]
+      },
+      {
+        "question_id": "1180",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 4.182011000011698,
+        "e2e_ms": null,
+        "rss_mib": 765.140625,
+        "returned": 5,
+        "ranking": [
+          "31272411",
+          "12885341",
+          "22705234",
+          "12100963"
+        ]
+      },
+      {
+        "question_id": "1187",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 8.304294000026857,
+        "e2e_ms": null,
+        "rss_mib": 765.76953125,
+        "returned": 5,
+        "ranking": [
+          "52873726",
+          "23180075",
+          "31851367",
+          "40447899",
+          "3514072"
+        ]
+      },
+      {
+        "question_id": "1202",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 4.6268529999906605,
+        "e2e_ms": null,
+        "rss_mib": 765.76953125,
+        "returned": 5,
+        "ranking": [
+          "21258863",
+          "3475317",
+          "22705234",
+          "40096222"
+        ]
+      },
+      {
+        "question_id": "1278",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 7.688816000154475,
+        "e2e_ms": null,
+        "rss_mib": 766.15234375,
+        "returned": 5,
+        "ranking": [
+          "30292811",
+          "44048701",
+          "14361849",
+          "2328272"
+        ]
+      },
+      {
+        "question_id": "1292",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 4.266245000053459,
+        "e2e_ms": null,
+        "rss_mib": 766.40625,
+        "returned": 5,
+        "ranking": [
+          "56893404",
+          "791050",
+          "15578265",
+          "31229233",
+          "36003142"
+        ]
+      },
+      {
+        "question_id": "130",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 6.518887000083851,
+        "e2e_ms": null,
+        "rss_mib": 766.47265625,
+        "returned": 5,
+        "ranking": [
+          "27768226"
+        ]
+      },
+      {
+        "question_id": "1303",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1.7646240000885882,
+        "e2e_ms": null,
+        "rss_mib": 766.47265625,
+        "returned": 5,
+        "ranking": [
+          "12631697",
+          "23702805",
+          "3662132"
+        ]
+      },
+      {
+        "question_id": "1335",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 2.4562400001286733,
+        "e2e_ms": null,
+        "rss_mib": 766.515625,
+        "returned": 5,
+        "ranking": [
+          "27910499",
+          "5483793",
+          "2714623",
+          "1196631"
+        ]
+      },
+      {
+        "question_id": "1339",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 4.7233049999704235,
+        "e2e_ms": null,
+        "rss_mib": 766.515625,
+        "returned": 5,
+        "ranking": [
+          "15482274",
+          "7986878",
+          "3203590",
+          "23702805"
+        ]
+      },
+      {
+        "question_id": "1352",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 5.175958000108949,
+        "e2e_ms": null,
+        "rss_mib": 766.515625,
+        "returned": 5,
+        "ranking": [
+          "12885341",
+          "8764879",
+          "8858602",
+          "22705234"
+        ]
+      },
+      {
+        "question_id": "1363",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 4.637473000002501,
+        "e2e_ms": null,
+        "rss_mib": 766.515625,
+        "returned": 5,
+        "ranking": [
+          "8290953",
+          "1122279",
+          "11840194",
+          "24921368"
+        ]
+      },
+      {
+        "question_id": "1368",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 3.525581000076272,
+        "e2e_ms": null,
+        "rss_mib": 766.64453125,
+        "returned": 5,
+        "ranking": [
+          "2425364",
+          "6227220",
+          "6313547",
+          "41646286"
+        ]
+      },
+      {
+        "question_id": "137",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 7.059784999910335,
+        "e2e_ms": null,
+        "rss_mib": 766.7734375,
+        "returned": 5,
+        "ranking": [
+          "26016929",
+          "313394",
+          "19675911"
+        ]
+      },
+      {
+        "question_id": "1382",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 2.391834000036397,
+        "e2e_ms": null,
+        "rss_mib": 766.8984375,
+        "returned": 5,
+        "ranking": [
+          "22914228",
+          "17755060",
+          "6625693",
+          "3067015"
+        ]
+      },
+      {
+        "question_id": "1385",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 0.5750489999627462,
+        "e2e_ms": null,
+        "rss_mib": 766.8984375,
+        "returned": 5,
+        "ranking": [
+          "306006",
+          "2714623",
+          "24335068",
+          "25942757",
+          "23393712"
+        ]
+      },
+      {
+        "question_id": "1395",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "retrieval_ms": 8.575212999858195,
+        "e2e_ms": null,
+        "rss_mib": 766.8984375,
+        "returned": 5,
+        "ranking": [
+          "36950726",
+          "16787954",
+          "17717391",
+          "9814332",
+          "2496002"
+        ]
+      },
+      {
+        "question_id": "171",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 30.787699000029534,
+        "e2e_ms": null,
+        "rss_mib": 766.90234375,
+        "returned": 5,
+        "ranking": [
+          "12670680",
+          "5476778",
+          "496873",
+          "3093512"
+        ]
+      },
+      {
+        "question_id": "183",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 3.9864999998826534,
+        "e2e_ms": null,
+        "rss_mib": 766.90625,
+        "returned": 5,
+        "ranking": [
+          "12827098",
+          "19822046",
+          "1667063",
+          "22406695"
+        ]
+      },
+      {
+        "question_id": "198",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 4.267707000053633,
+        "e2e_ms": null,
+        "rss_mib": 766.90625,
+        "returned": 5,
+        "ranking": [
+          "2177022",
+          "25942757",
+          "24921368",
+          "13765757",
+          "22705234"
+        ]
+      },
+      {
+        "question_id": "213",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 10.03427599994211,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "750781",
+          "13625993",
+          "5884524"
+        ]
+      },
+      {
+        "question_id": "216",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 4.552831999944829,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "21366394",
+          "13636631",
+          "7487927",
+          "21258863"
+        ]
+      },
+      {
+        "question_id": "218",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 4.226928999969459,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "21366394",
+          "31624828",
+          "20732789",
+          "21258863"
+        ]
+      },
+      {
+        "question_id": "230",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 4.474349000020084,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "3067015",
+          "857189",
+          "19487477",
+          "45638119"
+        ]
+      },
+      {
+        "question_id": "275",
+        "precision": 0.4,
+        "recall": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.6713860725233041,
+        "retrieval_ms": 7.693410999991102,
+        "e2e_ms": null,
+        "rss_mib": 766.953125,
+        "returned": 5,
+        "ranking": [
+          "4961038",
+          "1285713",
+          "33387953",
+          "14819804"
+        ]
+      },
+      {
+        "question_id": "3",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 5.903539999962959,
+        "e2e_ms": null,
+        "rss_mib": 766.95703125,
+        "returned": 5,
+        "ranking": [
+          "14717500",
+          "4414547",
+          "14019636",
+          "3093512"
+        ]
+      },
+      {
+        "question_id": "300",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "retrieval_ms": 11.098913000068933,
+        "e2e_ms": null,
+        "rss_mib": 767.02734375,
+        "returned": 5,
+        "ranking": [
+          "15551129",
+          "6828370",
+          "3553087"
+        ]
+      },
+      {
+        "question_id": "343",
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 4.893887999969593,
+        "e2e_ms": null,
+        "rss_mib": 767.02734375,
+        "returned": 5,
+        "ranking": [
+          "5884524",
+          "7873737",
+          "21257564"
+        ]
+      },
+      {
+        "question_id": "362",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 10.12141100000008,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "38587347",
+          "15488881",
+          "1471041",
+          "30369606"
+        ]
+      },
+      {
+        "question_id": "437",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 6.236823999870467,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "6407356",
+          "14118484",
+          "39281166",
+          "14658685"
+        ]
+      },
+      {
+        "question_id": "440",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 8.172643999841966,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "4423559",
+          "38485364",
+          "12909503",
+          "39763465"
+        ]
+      },
+      {
+        "question_id": "452",
+        "precision": 0.2,
+        "recall": 0.5,
+        "mrr": 0.5,
+        "ndcg": 0.38685280723454163,
+        "retrieval_ms": 3.161206999948263,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "2828460",
+          "464511",
+          "41925568",
+          "10546779",
+          "13205096"
+        ]
+      },
+      {
+        "question_id": "491",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 7.011772000169003,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "56893404",
+          "857189",
+          "19822046",
+          "7655029"
+        ]
+      },
+      {
+        "question_id": "51",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 4.252252000014778,
+        "e2e_ms": null,
+        "rss_mib": 767.03515625,
+        "returned": 5,
+        "ranking": [
+          "45638119",
+          "16734530",
+          "13765757",
+          "3355397"
+        ]
+      },
+      {
+        "question_id": "516",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 5.861680999942109,
+        "e2e_ms": null,
+        "rss_mib": 767.03515625,
+        "returned": 5,
+        "ranking": [
+          "29564505",
+          "20732789"
+        ]
+      },
+      {
+        "question_id": "525",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 6.79935000016485,
+        "e2e_ms": null,
+        "rss_mib": 767.03515625,
+        "returned": 5,
+        "ranking": [
+          "13639330",
+          "36547290",
+          "27274441",
+          "5409905",
+          "4387494"
+        ]
+      },
+      {
+        "question_id": "528",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 7.544912999946973,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "5476778",
+          "23326722",
+          "44420873",
+          "2837758"
+        ]
+      },
+      {
+        "question_id": "53",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 7.229959000142117,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "45638119",
+          "52925737",
+          "16734530",
+          "22401720"
+        ]
+      },
+      {
+        "question_id": "533",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 3.4550249999938387,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "12991445",
+          "23983289",
+          "1102268",
+          "13914198"
+        ]
+      },
+      {
+        "question_id": "535",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 4.493878999937806,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "43483151",
+          "31229233",
+          "15578265",
+          "41264017"
+        ]
+      },
+      {
+        "question_id": "552",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 7.941802999994252,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "1471041",
+          "33918970",
+          "44420873",
+          "41646286"
+        ]
+      },
+      {
+        "question_id": "560",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 7.28189200003726,
+        "e2e_ms": null,
+        "rss_mib": 767.22265625,
+        "returned": 5,
+        "ranking": [
+          "17438862",
+          "13905670",
+          "32927401",
+          "3475317",
+          "21258863"
+        ]
+      },
+      {
+        "question_id": "578",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 6.347992999963026,
+        "e2e_ms": null,
+        "rss_mib": 767.2109375,
+        "returned": 5,
+        "ranking": [
+          "8764879",
+          "3847200",
+          "46617075",
+          "14019636"
+        ]
+      },
+      {
+        "question_id": "593",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 5.5906449999838514,
+        "e2e_ms": null,
+        "rss_mib": 767.2109375,
+        "returned": 5,
+        "ranking": [
+          "19675911",
+          "20945963",
+          "37065914"
+        ]
+      },
+      {
+        "question_id": "613",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 2.612032999877556,
+        "e2e_ms": null,
+        "rss_mib": 767.21484375,
+        "returned": 5,
+        "ranking": [
+          "9638032",
+          "15426878",
+          "20943272",
+          "1649738"
+        ]
+      },
+      {
+        "question_id": "70",
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 3.511160000016389,
+        "e2e_ms": null,
+        "rss_mib": 767.21484375,
+        "returned": 5,
+        "ranking": [
+          "5956380",
+          "4414547",
+          "7225911"
+        ]
+      },
+      {
+        "question_id": "743",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1.4593529999729071,
+        "e2e_ms": null,
+        "rss_mib": 767.21484375,
+        "returned": 5,
+        "ranking": [
+          "32159283",
+          "1748921",
+          "5884524"
+        ]
+      },
+      {
+        "question_id": "768",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 5.708331000050748,
+        "e2e_ms": null,
+        "rss_mib": 767.21484375,
+        "returned": 5,
+        "ranking": [
+          "24335068",
+          "6421792",
+          "26104554",
+          "2904102",
+          "6647414"
+        ]
+      },
+      {
+        "question_id": "784",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 6.681679999928747,
+        "e2e_ms": null,
+        "rss_mib": 767.22265625,
+        "returned": 5,
+        "ranking": [
+          "2356950",
+          "2547636",
+          "14581009",
+          "5567223",
+          "1381673"
+        ]
+      },
+      {
+        "question_id": "800",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 6.4636410002094635,
+        "e2e_ms": null,
+        "rss_mib": 767.22265625,
+        "returned": 5,
+        "ranking": [
+          "8519911",
+          "2547636",
+          "2356950",
+          "40655970"
+        ]
+      },
+      {
+        "question_id": "814",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 9.687397000107012,
+        "e2e_ms": null,
+        "rss_mib": 767.2265625,
+        "returned": 5,
+        "ranking": [
+          "33387953",
+          "14241418",
+          "11615242",
+          "2714623"
+        ]
+      },
+      {
+        "question_id": "820",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1.088765000076819,
+        "e2e_ms": null,
+        "rss_mib": 767.2265625,
+        "returned": 5,
+        "ranking": [
+          "8646760",
+          "23180075",
+          "23576726",
+          "4387494"
+        ]
+      },
+      {
+        "question_id": "831",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "retrieval_ms": 4.359240999974645,
+        "e2e_ms": null,
+        "rss_mib": 751.28515625,
+        "returned": 5,
+        "ranking": [
+          "52873726",
+          "1065627",
+          "1897324"
+        ]
+      },
+      {
+        "question_id": "834",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 6.496302999948966,
+        "e2e_ms": null,
+        "rss_mib": 751.30859375,
+        "returned": 5,
+        "ranking": [
+          "22623275",
+          "23122306",
+          "4418878",
+          "3353748",
+          "22914228"
+        ]
+      },
+      {
+        "question_id": "914",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 2.9260080000312882,
+        "e2e_ms": null,
+        "rss_mib": 751.30859375,
+        "returned": 5,
+        "ranking": [
+          "20554003",
+          "1616661",
+          "11844791",
+          "2506153",
+          "24185667"
+        ]
+      },
+      {
+        "question_id": "922",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 4.4004380001752,
+        "e2e_ms": null,
+        "rss_mib": 751.30859375,
+        "returned": 5,
+        "ranking": [
+          "17077004",
+          "11230569",
+          "21274496"
+        ]
+      },
+      {
+        "question_id": "971",
+        "precision": 0.8,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 6.620409999868571,
+        "e2e_ms": null,
+        "rss_mib": 751.35546875,
+        "returned": 5,
+        "ranking": [
+          "9764256",
+          "27873158",
+          "46695481",
+          "28617573"
+        ]
+      },
+      {
+        "question_id": "982",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 6.601223999950889,
+        "e2e_ms": null,
+        "rss_mib": 751.40234375,
+        "returned": 5,
+        "ranking": [
+          "2988714",
+          "3591070",
+          "33036897",
+          "31851367",
+          "22003328"
+        ]
+      },
+      {
+        "question_id": "985",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 5.459719000100449,
+        "e2e_ms": null,
+        "rss_mib": 751.421875,
+        "returned": 5,
+        "ranking": [
+          "6828370",
+          "9159495",
+          "67787658",
+          "2356950"
+        ]
+      }
+    ],
+    "vector": [
+      {
+        "question_id": "1",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 25.83917700007987,
+        "e2e_ms": null,
+        "rss_mib": 756.94921875,
+        "returned": 5,
+        "ranking": [
+          "31715818",
+          "121581019",
+          "1769799",
+          "5567223",
+          "22530842"
+        ]
+      },
+      {
+        "question_id": "1021",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 29.980448000060278,
+        "e2e_ms": null,
+        "rss_mib": 762.203125,
+        "returned": 5,
+        "ranking": [
+          "9433958",
+          "12885341",
+          "5137019"
+        ]
+      },
+      {
+        "question_id": "1180",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306,
+        "retrieval_ms": 24.76733499997863,
+        "e2e_ms": null,
+        "rss_mib": 765.140625,
+        "returned": 5,
+        "ranking": [
+          "22623275",
+          "9021186",
+          "18467982",
+          "31272411",
+          "46478393"
+        ]
+      },
+      {
+        "question_id": "1187",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 27.194364000024507,
+        "e2e_ms": null,
+        "rss_mib": 765.76953125,
+        "returned": 5,
+        "ranking": [
+          "52873726",
+          "1897324",
+          "3203590"
+        ]
+      },
+      {
+        "question_id": "1202",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 28.108834000022398,
+        "e2e_ms": null,
+        "rss_mib": 765.7734375,
+        "returned": 5,
+        "ranking": [
+          "3475317",
+          "21258863",
+          "29399239",
+          "24044977"
+        ]
+      },
+      {
+        "question_id": "1278",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 29.37398399990343,
+        "e2e_ms": null,
+        "rss_mib": 765.96484375,
+        "returned": 5,
+        "ranking": [
+          "11335781",
+          "21009874",
+          "1196631",
+          "1471041"
+        ]
+      },
+      {
+        "question_id": "1292",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 70.49404200006393,
+        "e2e_ms": null,
+        "rss_mib": 766.40625,
+        "returned": 5,
+        "ranking": [
+          "56893404",
+          "17695748",
+          "6313547",
+          "27158570",
+          "13905670"
+        ]
+      },
+      {
+        "question_id": "130",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 25.40024200015978,
+        "e2e_ms": null,
+        "rss_mib": 766.47265625,
+        "returned": 5,
+        "ranking": [
+          "27768226"
+        ]
+      },
+      {
+        "question_id": "1303",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 22.46470699992642,
+        "e2e_ms": null,
+        "rss_mib": 766.47265625,
+        "returned": 5,
+        "ranking": [
+          "12631697",
+          "6549091",
+          "23865182"
+        ]
+      },
+      {
+        "question_id": "1335",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 29.296024999894144,
+        "e2e_ms": null,
+        "rss_mib": 766.47265625,
+        "returned": 5,
+        "ranking": [
+          "27910499",
+          "2714623",
+          "25747721",
+          "38587347"
+        ]
+      },
+      {
+        "question_id": "1339",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 25.427420000141865,
+        "e2e_ms": null,
+        "rss_mib": 766.515625,
+        "returned": 5,
+        "ranking": [
+          "15482274",
+          "116556376",
+          "32969964"
+        ]
+      },
+      {
+        "question_id": "1352",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 24.905321000005642,
+        "e2e_ms": null,
+        "rss_mib": 766.515625,
+        "returned": 5,
+        "ranking": [
+          "12885341",
+          "21274496",
+          "23180075"
+        ]
+      },
+      {
+        "question_id": "1363",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 27.132007000091107,
+        "e2e_ms": null,
+        "rss_mib": 766.515625,
+        "returned": 5,
+        "ranking": [
+          "32697244",
+          "1122279",
+          "496873",
+          "7373453"
+        ]
+      },
+      {
+        "question_id": "1368",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 29.64127800009919,
+        "e2e_ms": null,
+        "rss_mib": 766.58203125,
+        "returned": 5,
+        "ranking": [
+          "2425364",
+          "30292811",
+          "4515975",
+          "16252863"
+        ]
+      },
+      {
+        "question_id": "137",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 37.457916999983354,
+        "e2e_ms": null,
+        "rss_mib": 766.7734375,
+        "returned": 5,
+        "ranking": [
+          "26016929",
+          "26668245"
+        ]
+      },
+      {
+        "question_id": "1382",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 33.664539000028526,
+        "e2e_ms": null,
+        "rss_mib": 766.8984375,
+        "returned": 5,
+        "ranking": [
+          "17755060",
+          "22914228",
+          "5123516",
+          "23122306",
+          "6650933"
+        ]
+      },
+      {
+        "question_id": "1385",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 29.8305999999684,
+        "e2e_ms": null,
+        "rss_mib": 766.8984375,
+        "returned": 5,
+        "ranking": [
+          "306006",
+          "12956194",
+          "24335068",
+          "2714623",
+          "2177022"
+        ]
+      },
+      {
+        "question_id": "1395",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 33.98581700002978,
+        "e2e_ms": null,
+        "rss_mib": 766.8984375,
+        "returned": 5,
+        "ranking": [
+          "17717391",
+          "46617075",
+          "9764256",
+          "5567223"
+        ]
+      },
+      {
+        "question_id": "171",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 109.69254100018588,
+        "e2e_ms": null,
+        "rss_mib": 766.90234375,
+        "returned": 5,
+        "ranking": [
+          "12670680",
+          "29399239",
+          "22890091",
+          "1583134"
+        ]
+      },
+      {
+        "question_id": "183",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 40.275129000065135,
+        "e2e_ms": null,
+        "rss_mib": 766.90625,
+        "returned": 5,
+        "ranking": [
+          "22406695",
+          "12827098",
+          "35256900",
+          "38587347"
+        ]
+      },
+      {
+        "question_id": "198",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 72.38091299996086,
+        "e2e_ms": null,
+        "rss_mib": 766.90625,
+        "returned": 5,
+        "ranking": [
+          "21366394",
+          "857189",
+          "40867854",
+          "15983148"
+        ]
+      },
+      {
+        "question_id": "213",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 112.59343899996566,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "750781",
+          "13625993",
+          "5884524"
+        ]
+      },
+      {
+        "question_id": "216",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 24.650047000022823,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "21366394",
+          "22997657",
+          "2714623"
+        ]
+      },
+      {
+        "question_id": "218",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 30.409877000010965,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "21366394",
+          "29423324",
+          "3553087",
+          "20732789"
+        ]
+      },
+      {
+        "question_id": "230",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 25.494221000144535,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "3067015",
+          "19487477",
+          "45638119"
+        ]
+      },
+      {
+        "question_id": "275",
+        "precision": 0.6,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 27.925884000069345,
+        "e2e_ms": null,
+        "rss_mib": 766.97265625,
+        "returned": 5,
+        "ranking": [
+          "4961038",
+          "14819804",
+          "14241418"
+        ]
+      },
+      {
+        "question_id": "3",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 25.340115000062724,
+        "e2e_ms": null,
+        "rss_mib": 766.95703125,
+        "returned": 5,
+        "ranking": [
+          "14717500",
+          "13914198",
+          "4378885"
+        ]
+      },
+      {
+        "question_id": "300",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 33.44423499993354,
+        "e2e_ms": null,
+        "rss_mib": 767.02734375,
+        "returned": 5,
+        "ranking": [
+          "39929509",
+          "3553087",
+          "1748921",
+          "15551129"
+        ]
+      },
+      {
+        "question_id": "343",
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 28.585686000042188,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "5884524",
+          "7873737",
+          "750781"
+        ]
+      },
+      {
+        "question_id": "362",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 29.68053999984477,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "38587347",
+          "15488881",
+          "35256900",
+          "6076903"
+        ]
+      },
+      {
+        "question_id": "437",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 26.221111999802815,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "19822046",
+          "36713289",
+          "22543403",
+          "14019636"
+        ]
+      },
+      {
+        "question_id": "440",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 33.809075000135635,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "4423559",
+          "30152134",
+          "6076903"
+        ]
+      },
+      {
+        "question_id": "452",
+        "precision": 0.2,
+        "recall": 0.5,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.3065735963827292,
+        "retrieval_ms": 24.680993999936618,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "13592721",
+          "4378885",
+          "12804937",
+          "13980338"
+        ]
+      },
+      {
+        "question_id": "491",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 27.220674000091094,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "56893404",
+          "17695748",
+          "6313547",
+          "24921368",
+          "195352"
+        ]
+      },
+      {
+        "question_id": "51",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 30.948243000011644,
+        "e2e_ms": null,
+        "rss_mib": 767.03515625,
+        "returned": 5,
+        "ranking": [
+          "45638119",
+          "24249915",
+          "195680777",
+          "13765757"
+        ]
+      },
+      {
+        "question_id": "516",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 33.057409000093685,
+        "e2e_ms": null,
+        "rss_mib": 767.03515625,
+        "returned": 5,
+        "ranking": [
+          "29564505",
+          "20732789"
+        ]
+      },
+      {
+        "question_id": "525",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 25.82684200001495,
+        "e2e_ms": null,
+        "rss_mib": 767.0390625,
+        "returned": 5,
+        "ranking": [
+          "13639330",
+          "4387494",
+          "13790144",
+          "5409905",
+          "9451052"
+        ]
+      },
+      {
+        "question_id": "528",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 33.455354000125226,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "5476778",
+          "23326722",
+          "1471041",
+          "22705234"
+        ]
+      },
+      {
+        "question_id": "53",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 33.249393999994936,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "45638119",
+          "24249915",
+          "195680777",
+          "13765757"
+        ]
+      },
+      {
+        "question_id": "533",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 29.24705800000993,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "12991445",
+          "750781",
+          "5266423"
+        ]
+      },
+      {
+        "question_id": "535",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 25.945215000092503,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "39368721",
+          "43483151"
+        ]
+      },
+      {
+        "question_id": "552",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 36.63857999981701,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "1471041",
+          "17695748",
+          "44420873",
+          "33918970"
+        ]
+      },
+      {
+        "question_id": "560",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 35.88106500001231,
+        "e2e_ms": null,
+        "rss_mib": 767.22265625,
+        "returned": 5,
+        "ranking": [
+          "45449835",
+          "24044977",
+          "21258863"
+        ]
+      },
+      {
+        "question_id": "578",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 39.14661899989369,
+        "e2e_ms": null,
+        "rss_mib": 767.2109375,
+        "returned": 5,
+        "ranking": [
+          "8764879",
+          "33796570",
+          "15983148",
+          "15365719"
+        ]
+      },
+      {
+        "question_id": "593",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 40.05228100004388,
+        "e2e_ms": null,
+        "rss_mib": 767.2109375,
+        "returned": 5,
+        "ranking": [
+          "19675911",
+          "20945963",
+          "13230773"
+        ]
+      },
+      {
+        "question_id": "613",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 72.19671999996535,
+        "e2e_ms": null,
+        "rss_mib": 767.21484375,
+        "returned": 5,
+        "ranking": [
+          "9638032",
+          "1897324",
+          "17805221",
+          "13002003"
+        ]
+      },
+      {
+        "question_id": "70",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 35.95287300004202,
+        "e2e_ms": null,
+        "rss_mib": 767.21484375,
+        "returned": 5,
+        "ranking": [
+          "43880096",
+          "6896063",
+          "31624828",
+          "8519911"
+        ]
+      },
+      {
+        "question_id": "743",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 29.494033999981184,
+        "e2e_ms": null,
+        "rss_mib": 767.21484375,
+        "returned": 5,
+        "ranking": [
+          "8290953",
+          "32159283",
+          "7873737",
+          "22281684"
+        ]
+      },
+      {
+        "question_id": "768",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 28.476396999849385,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "2496002",
+          "17695748",
+          "306006",
+          "5483793",
+          "36950726"
+        ]
+      },
+      {
+        "question_id": "784",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 27.245392000168067,
+        "e2e_ms": null,
+        "rss_mib": 767.22265625,
+        "returned": 5,
+        "ranking": [
+          "2356950",
+          "5409325",
+          "9159495",
+          "14581009"
+        ]
+      },
+      {
+        "question_id": "800",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 27.59612299996661,
+        "e2e_ms": null,
+        "rss_mib": 767.22265625,
+        "returned": 5,
+        "ranking": [
+          "22543403",
+          "22038539",
+          "40349336"
+        ]
+      },
+      {
+        "question_id": "814",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 45.91811900013454,
+        "e2e_ms": null,
+        "rss_mib": 767.2265625,
+        "returned": 5,
+        "ranking": [
+          "33387953",
+          "27403802",
+          "24249915"
+        ]
+      },
+      {
+        "question_id": "820",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 25.42950099996233,
+        "e2e_ms": null,
+        "rss_mib": 767.2265625,
+        "returned": 5,
+        "ranking": [
+          "18467982",
+          "22623275",
+          "40447899",
+          "39929509",
+          "22003328"
+        ]
+      },
+      {
+        "question_id": "831",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 114.78213700002016,
+        "e2e_ms": null,
+        "rss_mib": 751.28515625,
+        "returned": 5,
+        "ranking": [
+          "8646760",
+          "52873726",
+          "36399109",
+          "27403802"
+        ]
+      },
+      {
+        "question_id": "834",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 32.935059999999794,
+        "e2e_ms": null,
+        "rss_mib": 751.30859375,
+        "returned": 5,
+        "ranking": [
+          "23122306",
+          "7487927",
+          "23576726",
+          "18467982"
+        ]
+      },
+      {
+        "question_id": "914",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 30.756356999972922,
+        "e2e_ms": null,
+        "rss_mib": 751.30859375,
+        "returned": 5,
+        "ranking": [
+          "3203590",
+          "24624992",
+          "31272411",
+          "22674621"
+        ]
+      },
+      {
+        "question_id": "922",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 24.79527900004541,
+        "e2e_ms": null,
+        "rss_mib": 751.30859375,
+        "returned": 5,
+        "ranking": [
+          "17077004",
+          "11230569",
+          "9021186"
+        ]
+      },
+      {
+        "question_id": "971",
+        "precision": 0.4,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 0.6366824387328317,
+        "retrieval_ms": 31.88718000001245,
+        "e2e_ms": null,
+        "rss_mib": 751.34375,
+        "returned": 5,
+        "ranking": [
+          "27873158",
+          "9764256"
+        ]
+      },
+      {
+        "question_id": "982",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 26.56161200002316,
+        "e2e_ms": null,
+        "rss_mib": 751.40234375,
+        "returned": 5,
+        "ranking": [
+          "2988714",
+          "3845894",
+          "27396415",
+          "8646760",
+          "18467982"
+        ]
+      },
+      {
+        "question_id": "985",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 25.410663000002387,
+        "e2e_ms": null,
+        "rss_mib": 751.421875,
+        "returned": 5,
+        "ranking": [
+          "6828370",
+          "32324430",
+          "2356950",
+          "46478393"
+        ]
+      }
+    ],
+    "hybrid": [
+      {
+        "question_id": "1",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 24.533666000024823,
+        "e2e_ms": null,
+        "rss_mib": 756.94921875,
+        "returned": 5,
+        "ranking": [
+          "11840194",
+          "38805486",
+          "4459491",
+          "121581019"
+        ]
+      },
+      {
+        "question_id": "1021",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 39.1099349999422,
+        "e2e_ms": null,
+        "rss_mib": 762.203125,
+        "returned": 5,
+        "ranking": [
+          "9433958",
+          "12885341",
+          "46202852"
+        ]
+      },
+      {
+        "question_id": "1180",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 35.76050399988162,
+        "e2e_ms": null,
+        "rss_mib": 764.20703125,
+        "returned": 5,
+        "ranking": [
+          "31272411",
+          "9433958",
+          "12885341",
+          "22623275"
+        ]
+      },
+      {
+        "question_id": "1187",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 35.4049649999979,
+        "e2e_ms": null,
+        "rss_mib": 765.76953125,
+        "returned": 5,
+        "ranking": [
+          "52873726",
+          "40447899",
+          "33986507",
+          "3203590"
+        ]
+      },
+      {
+        "question_id": "1202",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 30.378928999880372,
+        "e2e_ms": null,
+        "rss_mib": 765.7734375,
+        "returned": 5,
+        "ranking": [
+          "21258863",
+          "3475317",
+          "35256900",
+          "16066726"
+        ]
+      },
+      {
+        "question_id": "1278",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "retrieval_ms": 30.489742000099795,
+        "e2e_ms": null,
+        "rss_mib": 765.96484375,
+        "returned": 5,
+        "ranking": [
+          "21009874",
+          "7986878",
+          "11335781",
+          "30292811"
+        ]
+      },
+      {
+        "question_id": "1292",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 37.338127999873905,
+        "e2e_ms": null,
+        "rss_mib": 766.15625,
+        "returned": 5,
+        "ranking": [
+          "56893404",
+          "15578265",
+          "195352",
+          "17695748",
+          "791050"
+        ]
+      },
+      {
+        "question_id": "130",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 30.26662699994631,
+        "e2e_ms": null,
+        "rss_mib": 766.47265625,
+        "returned": 5,
+        "ranking": [
+          "27768226"
+        ]
+      },
+      {
+        "question_id": "1303",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 25.412159000097745,
+        "e2e_ms": null,
+        "rss_mib": 766.47265625,
+        "returned": 5,
+        "ranking": [
+          "12631697",
+          "11840194",
+          "23702805",
+          "6549091"
+        ]
+      },
+      {
+        "question_id": "1335",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 29.8010169999543,
+        "e2e_ms": null,
+        "rss_mib": 766.47265625,
+        "returned": 5,
+        "ranking": [
+          "27910499",
+          "2714623",
+          "25747721",
+          "1196631"
+        ]
+      },
+      {
+        "question_id": "1339",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 30.697418000045218,
+        "e2e_ms": null,
+        "rss_mib": 766.515625,
+        "returned": 5,
+        "ranking": [
+          "15482274",
+          "116556376",
+          "7986878"
+        ]
+      },
+      {
+        "question_id": "1352",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 30.17325499990875,
+        "e2e_ms": null,
+        "rss_mib": 766.515625,
+        "returned": 5,
+        "ranking": [
+          "12885341",
+          "8764879",
+          "22705234",
+          "5476778"
+        ]
+      },
+      {
+        "question_id": "1363",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 28.90934499987452,
+        "e2e_ms": null,
+        "rss_mib": 766.515625,
+        "returned": 5,
+        "ranking": [
+          "1122279",
+          "8290953",
+          "11840194",
+          "32697244"
+        ]
+      },
+      {
+        "question_id": "1368",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 35.51228700007414,
+        "e2e_ms": null,
+        "rss_mib": 766.58203125,
+        "returned": 5,
+        "ranking": [
+          "2425364",
+          "4515975",
+          "41646286",
+          "6313547",
+          "2958458"
+        ]
+      },
+      {
+        "question_id": "137",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 41.68341800004782,
+        "e2e_ms": null,
+        "rss_mib": 766.6484375,
+        "returned": 5,
+        "ranking": [
+          "26016929",
+          "313394",
+          "26668245"
+        ]
+      },
+      {
+        "question_id": "1382",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 36.44005000001016,
+        "e2e_ms": null,
+        "rss_mib": 766.8984375,
+        "returned": 5,
+        "ranking": [
+          "17755060",
+          "22914228",
+          "13889962",
+          "5123516",
+          "6625693"
+        ]
+      },
+      {
+        "question_id": "1385",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 31.84502700014491,
+        "e2e_ms": null,
+        "rss_mib": 766.8984375,
+        "returned": 5,
+        "ranking": [
+          "306006",
+          "2714623",
+          "24335068",
+          "12956194",
+          "23393712"
+        ]
+      },
+      {
+        "question_id": "1395",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 35.49197200004528,
+        "e2e_ms": null,
+        "rss_mib": 766.8984375,
+        "returned": 5,
+        "ranking": [
+          "17717391",
+          "46695481",
+          "28617573",
+          "36950726",
+          "16787954"
+        ]
+      },
+      {
+        "question_id": "171",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 110.04487900004278,
+        "e2e_ms": null,
+        "rss_mib": 766.90234375,
+        "returned": 5,
+        "ranking": [
+          "12670680",
+          "496873",
+          "29399239",
+          "5476778"
+        ]
+      },
+      {
+        "question_id": "183",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 79.57534199999827,
+        "e2e_ms": null,
+        "rss_mib": 766.90625,
+        "returned": 5,
+        "ranking": [
+          "12827098",
+          "22406695",
+          "35256900",
+          "14550841"
+        ]
+      },
+      {
+        "question_id": "198",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 76.48214000005282,
+        "e2e_ms": null,
+        "rss_mib": 766.90625,
+        "returned": 5,
+        "ranking": [
+          "2177022",
+          "5137019",
+          "21366394",
+          "25942757",
+          "857189"
+        ]
+      },
+      {
+        "question_id": "213",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 46.082794999847465,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "750781",
+          "13625993",
+          "5884524"
+        ]
+      },
+      {
+        "question_id": "216",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 69.39265699998032,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "21366394",
+          "13636631",
+          "22997657"
+        ]
+      },
+      {
+        "question_id": "218",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 29.051505000097677,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "21366394",
+          "20732789",
+          "3553087",
+          "21258863"
+        ]
+      },
+      {
+        "question_id": "230",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 32.710524999856716,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "3067015",
+          "19487477",
+          "45638119"
+        ]
+      },
+      {
+        "question_id": "275",
+        "precision": 0.4,
+        "recall": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.7653606369886217,
+        "retrieval_ms": 36.83773700004167,
+        "e2e_ms": null,
+        "rss_mib": 766.97265625,
+        "returned": 5,
+        "ranking": [
+          "4961038",
+          "14819804",
+          "1285713"
+        ]
+      },
+      {
+        "question_id": "3",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 35.27210600009312,
+        "e2e_ms": null,
+        "rss_mib": 766.95703125,
+        "returned": 5,
+        "ranking": [
+          "14717500",
+          "4414547",
+          "4378885"
+        ]
+      },
+      {
+        "question_id": "300",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 33.49638000008781,
+        "e2e_ms": null,
+        "rss_mib": 767.02734375,
+        "returned": 5,
+        "ranking": [
+          "15551129",
+          "3553087",
+          "36547290",
+          "14050257"
+        ]
+      },
+      {
+        "question_id": "343",
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 32.628401000010854,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "5884524",
+          "7873737",
+          "7373453"
+        ]
+      },
+      {
+        "question_id": "362",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 36.35892200009039,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "38587347",
+          "15488881",
+          "35256900",
+          "32101982"
+        ]
+      },
+      {
+        "question_id": "437",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 40.36487500002295,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "36713289",
+          "19822046",
+          "6407356"
+        ]
+      },
+      {
+        "question_id": "440",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 34.0072510000482,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "4423559",
+          "30152134",
+          "39763465",
+          "38485364"
+        ]
+      },
+      {
+        "question_id": "452",
+        "precision": 0.2,
+        "recall": 0.5,
+        "mrr": 0.5,
+        "ndcg": 0.38685280723454163,
+        "retrieval_ms": 29.326302999834297,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "4378885",
+          "464511",
+          "4465608",
+          "17945638",
+          "13592721"
+        ]
+      },
+      {
+        "question_id": "491",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 36.56033099991873,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "56893404",
+          "19822046",
+          "857189",
+          "21472388",
+          "195352"
+        ]
+      },
+      {
+        "question_id": "51",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 31.577048999906765,
+        "e2e_ms": null,
+        "rss_mib": 767.03515625,
+        "returned": 5,
+        "ranking": [
+          "45638119",
+          "24249915",
+          "13765757",
+          "16734530"
+        ]
+      },
+      {
+        "question_id": "516",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 29.986254000050394,
+        "e2e_ms": null,
+        "rss_mib": 767.03515625,
+        "returned": 5,
+        "ranking": [
+          "29564505",
+          "20732789"
+        ]
+      },
+      {
+        "question_id": "525",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 34.428149999939706,
+        "e2e_ms": null,
+        "rss_mib": 767.0390625,
+        "returned": 5,
+        "ranking": [
+          "13639330",
+          "4387494",
+          "5409905",
+          "13790144",
+          "27274441"
+        ]
+      },
+      {
+        "question_id": "528",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 38.43531699999403,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "5476778",
+          "23326722",
+          "22705234",
+          "1583134"
+        ]
+      },
+      {
+        "question_id": "53",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 33.0151460000252,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "45638119",
+          "13765757",
+          "24249915",
+          "4414547",
+          "16734530"
+        ]
+      },
+      {
+        "question_id": "533",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 29.82620600005248,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "12991445",
+          "23983289",
+          "750781"
+        ]
+      },
+      {
+        "question_id": "535",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306,
+        "retrieval_ms": 27.173320000201784,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "43483151",
+          "54490092",
+          "750781",
+          "39368721",
+          "15578265"
+        ]
+      },
+      {
+        "question_id": "552",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 36.781494000024395,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "1471041",
+          "44420873",
+          "17695748",
+          "33918970"
+        ]
+      },
+      {
+        "question_id": "560",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 33.959074999984296,
+        "e2e_ms": null,
+        "rss_mib": 767.22265625,
+        "returned": 5,
+        "ranking": [
+          "24044977",
+          "21258863",
+          "32927401",
+          "13905670",
+          "20722510"
+        ]
+      },
+      {
+        "question_id": "578",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 45.368092999979126,
+        "e2e_ms": null,
+        "rss_mib": 767.2109375,
+        "returned": 5,
+        "ranking": [
+          "8764879",
+          "4423559",
+          "33796570",
+          "3847200"
+        ]
+      },
+      {
+        "question_id": "593",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 42.1250350000264,
+        "e2e_ms": null,
+        "rss_mib": 767.2109375,
+        "returned": 5,
+        "ranking": [
+          "19675911",
+          "20945963",
+          "5884524",
+          "39368721"
+        ]
+      },
+      {
+        "question_id": "613",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 44.62811500002317,
+        "e2e_ms": null,
+        "rss_mib": 767.21484375,
+        "returned": 5,
+        "ranking": [
+          "9638032",
+          "4926049",
+          "2335873",
+          "23393712"
+        ]
+      },
+      {
+        "question_id": "70",
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6934264036172708,
+        "retrieval_ms": 46.93052400011766,
+        "e2e_ms": null,
+        "rss_mib": 767.21484375,
+        "returned": 5,
+        "ranking": [
+          "43880096",
+          "4414547",
+          "5956380",
+          "6896063"
+        ]
+      },
+      {
+        "question_id": "743",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 27.398512999980085,
+        "e2e_ms": null,
+        "rss_mib": 767.21484375,
+        "returned": 5,
+        "ranking": [
+          "32159283",
+          "8290953",
+          "22530842",
+          "3619372"
+        ]
+      },
+      {
+        "question_id": "768",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 30.10770700007015,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "6421792",
+          "26104554",
+          "24335068",
+          "2496002",
+          "17695748"
+        ]
+      },
+      {
+        "question_id": "784",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 30.905641000117612,
+        "e2e_ms": null,
+        "rss_mib": 767.22265625,
+        "returned": 5,
+        "ranking": [
+          "2356950",
+          "14581009",
+          "5567223",
+          "7492420"
+        ]
+      },
+      {
+        "question_id": "800",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 31.352290999848265,
+        "e2e_ms": null,
+        "rss_mib": 767.22265625,
+        "returned": 5,
+        "ranking": [
+          "22543403",
+          "9159495",
+          "8519911",
+          "2356950"
+        ]
+      },
+      {
+        "question_id": "814",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 37.29847099998551,
+        "e2e_ms": null,
+        "rss_mib": 767.2265625,
+        "returned": 5,
+        "ranking": [
+          "33387953",
+          "24249915",
+          "46617075",
+          "52925737"
+        ]
+      },
+      {
+        "question_id": "820",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 26.587199000005057,
+        "e2e_ms": null,
+        "rss_mib": 767.2265625,
+        "returned": 5,
+        "ranking": [
+          "18467982",
+          "40447899",
+          "34198365",
+          "1259280"
+        ]
+      },
+      {
+        "question_id": "831",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 40.656213999909596,
+        "e2e_ms": null,
+        "rss_mib": 751.28515625,
+        "returned": 5,
+        "ranking": [
+          "52873726",
+          "8646760",
+          "9638032",
+          "38751591"
+        ]
+      },
+      {
+        "question_id": "834",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 34.59401200007051,
+        "e2e_ms": null,
+        "rss_mib": 751.28515625,
+        "returned": 5,
+        "ranking": [
+          "23122306",
+          "22623275",
+          "27403802",
+          "4418878"
+        ]
+      },
+      {
+        "question_id": "914",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "retrieval_ms": 28.56734600004529,
+        "e2e_ms": null,
+        "rss_mib": 751.30859375,
+        "returned": 5,
+        "ranking": [
+          "24335068",
+          "20554003",
+          "3203590",
+          "1616661",
+          "24624992"
+        ]
+      },
+      {
+        "question_id": "922",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 28.236492000132785,
+        "e2e_ms": null,
+        "rss_mib": 751.30859375,
+        "returned": 5,
+        "ranking": [
+          "17077004",
+          "11230569",
+          "9021186"
+        ]
+      },
+      {
+        "question_id": "971",
+        "precision": 0.8,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 34.027540999886696,
+        "e2e_ms": null,
+        "rss_mib": 751.34375,
+        "returned": 5,
+        "ranking": [
+          "27873158",
+          "9764256",
+          "46695481",
+          "28617573"
+        ]
+      },
+      {
+        "question_id": "982",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 33.83209399999032,
+        "e2e_ms": null,
+        "rss_mib": 751.35546875,
+        "returned": 5,
+        "ranking": [
+          "2988714",
+          "27396415",
+          "24737389",
+          "38751591"
+        ]
+      },
+      {
+        "question_id": "985",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 30.735299999832932,
+        "e2e_ms": null,
+        "rss_mib": 751.421875,
+        "returned": 5,
+        "ranking": [
+          "6828370",
+          "2356950",
+          "9159495",
+          "153744"
+        ]
+      }
+    ],
+    "hybrid_rerank": [
+      {
+        "question_id": "1",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 1283.3074830000442,
+        "e2e_ms": null,
+        "rss_mib": 762.19921875,
+        "returned": 1,
+        "ranking": [
+          "121581019"
+        ]
+      },
+      {
+        "question_id": "1021",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 966.9070659999761,
+        "e2e_ms": null,
+        "rss_mib": 764.203125,
+        "returned": 5,
+        "ranking": [
+          "9433958",
+          "36547290",
+          "15488881",
+          "33986507"
+        ]
+      },
+      {
+        "question_id": "1180",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1043.1750570000986,
+        "e2e_ms": null,
+        "rss_mib": 765.140625,
+        "returned": 5,
+        "ranking": [
+          "31272411",
+          "9433958",
+          "7225911",
+          "9021186"
+        ]
+      },
+      {
+        "question_id": "1187",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 992.8634820000752,
+        "e2e_ms": null,
+        "rss_mib": 765.76953125,
+        "returned": 5,
+        "ranking": [
+          "52873726",
+          "1065627",
+          "39929509"
+        ]
+      },
+      {
+        "question_id": "1202",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 942.7119759998277,
+        "e2e_ms": null,
+        "rss_mib": 765.9609375,
+        "returned": 5,
+        "ranking": [
+          "3475317",
+          "21258863",
+          "15488881",
+          "38587347"
+        ]
+      },
+      {
+        "question_id": "1278",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 1128.8186829999631,
+        "e2e_ms": null,
+        "rss_mib": 766.15234375,
+        "returned": 5,
+        "ranking": [
+          "21009874",
+          "11335781",
+          "7986878"
+        ]
+      },
+      {
+        "question_id": "1292",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1585.4508489999262,
+        "e2e_ms": null,
+        "rss_mib": 766.40625,
+        "returned": 5,
+        "ranking": [
+          "56893404",
+          "31229233",
+          "3355397",
+          "41264017",
+          "23665162"
+        ]
+      },
+      {
+        "question_id": "130",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1124.959047999937,
+        "e2e_ms": null,
+        "rss_mib": 766.47265625,
+        "returned": 5,
+        "ranking": [
+          "27768226"
+        ]
+      },
+      {
+        "question_id": "1303",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1043.2874269999957,
+        "e2e_ms": null,
+        "rss_mib": 766.47265625,
+        "returned": 3,
+        "ranking": [
+          "12631697",
+          "23702805"
+        ]
+      },
+      {
+        "question_id": "1335",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 962.5026500000331,
+        "e2e_ms": null,
+        "rss_mib": 766.515625,
+        "returned": 5,
+        "ranking": [
+          "27910499",
+          "25817686",
+          "3619372",
+          "5483793"
+        ]
+      },
+      {
+        "question_id": "1339",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1034.3955939999887,
+        "e2e_ms": null,
+        "rss_mib": 766.515625,
+        "returned": 2,
+        "ranking": [
+          "15482274"
+        ]
+      },
+      {
+        "question_id": "1352",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 931.2528849998216,
+        "e2e_ms": null,
+        "rss_mib": 766.515625,
+        "returned": 5,
+        "ranking": [
+          "12885341",
+          "8764879",
+          "46202852"
+        ]
+      },
+      {
+        "question_id": "1363",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1201.9321450000007,
+        "e2e_ms": null,
+        "rss_mib": 766.578125,
+        "returned": 2,
+        "ranking": [
+          "8290953",
+          "1122279"
+        ]
+      },
+      {
+        "question_id": "1368",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1739.9856960000761,
+        "e2e_ms": null,
+        "rss_mib": 766.64453125,
+        "returned": 4,
+        "ranking": [
+          "2425364",
+          "41646286",
+          "6313547"
+        ]
+      },
+      {
+        "question_id": "137",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1584.5103569999992,
+        "e2e_ms": null,
+        "rss_mib": 766.7734375,
+        "returned": 5,
+        "ranking": [
+          "26016929",
+          "313394",
+          "26668245"
+        ]
+      },
+      {
+        "question_id": "1382",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1632.9066590001275,
+        "e2e_ms": null,
+        "rss_mib": 766.8984375,
+        "returned": 5,
+        "ranking": [
+          "17755060",
+          "22914228",
+          "33387953",
+          "17695748",
+          "4387494"
+        ]
+      },
+      {
+        "question_id": "1385",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1188.8194289999774,
+        "e2e_ms": null,
+        "rss_mib": 766.8984375,
+        "returned": 5,
+        "ranking": [
+          "306006",
+          "2714623",
+          "12956194",
+          "23393712",
+          "14768471"
+        ]
+      },
+      {
+        "question_id": "1395",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1373.6482989997967,
+        "e2e_ms": null,
+        "rss_mib": 766.8984375,
+        "returned": 2,
+        "ranking": [
+          "17717391",
+          "46617075"
+        ]
+      },
+      {
+        "question_id": "171",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1798.6701840000023,
+        "e2e_ms": null,
+        "rss_mib": 766.90234375,
+        "returned": 5,
+        "ranking": [
+          "12670680",
+          "496873",
+          "5476778",
+          "21258863"
+        ]
+      },
+      {
+        "question_id": "183",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 3109.516766999832,
+        "e2e_ms": null,
+        "rss_mib": 766.90625,
+        "returned": 5,
+        "ranking": [
+          "12827098",
+          "22406695",
+          "14550841",
+          "35256900"
+        ]
+      },
+      {
+        "question_id": "198",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 3407.288914999981,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 2,
+        "ranking": [
+          "2177022",
+          "25942757"
+        ]
+      },
+      {
+        "question_id": "213",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 6360.529958000143,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "750781",
+          "13625993",
+          "44048701",
+          "21884059",
+          "7873737"
+        ]
+      },
+      {
+        "question_id": "216",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1615.2494579998802,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "21366394",
+          "1982286",
+          "22997657",
+          "13636631"
+        ]
+      },
+      {
+        "question_id": "218",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 952.9319350001515,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 5,
+        "ranking": [
+          "21366394",
+          "21258863",
+          "20732789"
+        ]
+      },
+      {
+        "question_id": "230",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 932.2726329999114,
+        "e2e_ms": null,
+        "rss_mib": 766.96875,
+        "returned": 3,
+        "ranking": [
+          "3067015",
+          "45638119"
+        ]
+      },
+      {
+        "question_id": "275",
+        "precision": 0.6,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9674679834891693,
+        "retrieval_ms": 1328.2864839998183,
+        "e2e_ms": null,
+        "rss_mib": 766.953125,
+        "returned": 5,
+        "ranking": [
+          "4961038",
+          "14241418",
+          "1285713",
+          "14819804"
+        ]
+      },
+      {
+        "question_id": "3",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 943.509658000039,
+        "e2e_ms": null,
+        "rss_mib": 766.95703125,
+        "returned": 5,
+        "ranking": [
+          "14717500",
+          "4414547",
+          "4378885"
+        ]
+      },
+      {
+        "question_id": "300",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1255.295427000192,
+        "e2e_ms": null,
+        "rss_mib": 767.02734375,
+        "returned": 5,
+        "ranking": [
+          "3553087",
+          "39929509",
+          "15551129",
+          "6828370"
+        ]
+      },
+      {
+        "question_id": "343",
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1002.3749399999815,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "7873737",
+          "5884524",
+          "43483151"
+        ]
+      },
+      {
+        "question_id": "362",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1034.322917000054,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "38587347",
+          "15488881",
+          "1471041",
+          "17708753"
+        ]
+      },
+      {
+        "question_id": "437",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 943.6118890000671,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 4,
+        "ranking": [
+          "36713289",
+          "39281166",
+          "22543403",
+          "13889962"
+        ]
+      },
+      {
+        "question_id": "440",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1024.0140599998995,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "4423559",
+          "38485364",
+          "30152134"
+        ]
+      },
+      {
+        "question_id": "452",
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9197207891481876,
+        "retrieval_ms": 933.1670779999968,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "464511",
+          "4378885",
+          "12804937",
+          "2828460"
+        ]
+      },
+      {
+        "question_id": "491",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1077.8650800000378,
+        "e2e_ms": null,
+        "rss_mib": 767.03125,
+        "returned": 5,
+        "ranking": [
+          "56893404",
+          "857189",
+          "19822046",
+          "17695748"
+        ]
+      },
+      {
+        "question_id": "51",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1069.7604460001457,
+        "e2e_ms": null,
+        "rss_mib": 767.03515625,
+        "returned": 5,
+        "ranking": [
+          "45638119",
+          "16734530",
+          "1389264",
+          "4414547",
+          "22401720"
+        ]
+      },
+      {
+        "question_id": "516",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 953.5147719998349,
+        "e2e_ms": null,
+        "rss_mib": 767.03515625,
+        "returned": 5,
+        "ranking": [
+          "29564505",
+          "20732789"
+        ]
+      },
+      {
+        "question_id": "525",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 949.6471990000828,
+        "e2e_ms": null,
+        "rss_mib": 767.0390625,
+        "returned": 5,
+        "ranking": [
+          "13639330",
+          "36547290",
+          "5409905",
+          "2714623",
+          "4387494"
+        ]
+      },
+      {
+        "question_id": "528",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 1016.9015100000252,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "23326722",
+          "5476778",
+          "46202852",
+          "38747567"
+        ]
+      },
+      {
+        "question_id": "53",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1038.9185720000569,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "45638119",
+          "52925737",
+          "22401720",
+          "7795952",
+          "16734530"
+        ]
+      },
+      {
+        "question_id": "533",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 961.06027299993,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 4,
+        "ranking": [
+          "12991445",
+          "23983289"
+        ]
+      },
+      {
+        "question_id": "535",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 1032.4612379999962,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 5,
+        "ranking": [
+          "54490092",
+          "43483151",
+          "24921368",
+          "195352",
+          "31229233"
+        ]
+      },
+      {
+        "question_id": "552",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 947.1710109999094,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 4,
+        "ranking": [
+          "1471041",
+          "17695748",
+          "44420873"
+        ]
+      },
+      {
+        "question_id": "560",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 1035.8296490001067,
+        "e2e_ms": null,
+        "rss_mib": 767.22265625,
+        "returned": 5,
+        "ranking": [
+          "21258863",
+          "18956141",
+          "45449835",
+          "24044977"
+        ]
+      },
+      {
+        "question_id": "578",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1121.5919100000065,
+        "e2e_ms": null,
+        "rss_mib": 767.2109375,
+        "returned": 5,
+        "ranking": [
+          "8764879",
+          "33796570",
+          "4423559",
+          "3847200"
+        ]
+      },
+      {
+        "question_id": "593",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1515.5951780000123,
+        "e2e_ms": null,
+        "rss_mib": 767.2109375,
+        "returned": 5,
+        "ranking": [
+          "19675911",
+          "37731372",
+          "1102268",
+          "5884524"
+        ]
+      },
+      {
+        "question_id": "613",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1239.2337479998332,
+        "e2e_ms": null,
+        "rss_mib": 767.21484375,
+        "returned": 5,
+        "ranking": [
+          "9638032",
+          "12909503",
+          "12588500",
+          "2335873"
+        ]
+      },
+      {
+        "question_id": "70",
+        "precision": 0.2,
+        "recall": 0.5,
+        "mrr": 0.25,
+        "ndcg": 0.2640681225725909,
+        "retrieval_ms": 1050.6011219999891,
+        "e2e_ms": null,
+        "rss_mib": 767.21484375,
+        "returned": 5,
+        "ranking": [
+          "6896063",
+          "31624828",
+          "43880096",
+          "4414547"
+        ]
+      },
+      {
+        "question_id": "743",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1137.8992240001935,
+        "e2e_ms": null,
+        "rss_mib": 767.21484375,
+        "returned": 5,
+        "ranking": [
+          "32159283",
+          "22281684",
+          "8290953"
+        ]
+      },
+      {
+        "question_id": "768",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 962.3550450000948,
+        "e2e_ms": null,
+        "rss_mib": 767.21875,
+        "returned": 2,
+        "ranking": [
+          "43880096",
+          "13639330"
+        ]
+      },
+      {
+        "question_id": "784",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 957.6494020000155,
+        "e2e_ms": null,
+        "rss_mib": 767.22265625,
+        "returned": 5,
+        "ranking": [
+          "2356950",
+          "14581009",
+          "2547636",
+          "7492420",
+          "27127885"
+        ]
+      },
+      {
+        "question_id": "800",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 932.0114879999437,
+        "e2e_ms": null,
+        "rss_mib": 767.22265625,
+        "returned": 5,
+        "ranking": [
+          "22543403",
+          "2547636",
+          "2356950",
+          "9159495",
+          "40349336"
+        ]
+      },
+      {
+        "question_id": "814",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1018.109953000021,
+        "e2e_ms": null,
+        "rss_mib": 767.2265625,
+        "returned": 5,
+        "ranking": [
+          "33387953",
+          "14241418",
+          "4961038",
+          "24249915"
+        ]
+      },
+      {
+        "question_id": "820",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 1021.6099499998563,
+        "e2e_ms": null,
+        "rss_mib": 751.28515625,
+        "returned": 5,
+        "ranking": [
+          "40447899",
+          "8646760",
+          "23576726",
+          "23180075"
+        ]
+      },
+      {
+        "question_id": "831",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 1010.1534169998558,
+        "e2e_ms": null,
+        "rss_mib": 751.28515625,
+        "returned": 5,
+        "ranking": [
+          "27403802",
+          "52873726",
+          "1065627"
+        ]
+      },
+      {
+        "question_id": "834",
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "retrieval_ms": 1005.8481209998718,
+        "e2e_ms": null,
+        "rss_mib": 751.30859375,
+        "returned": 5,
+        "ranking": [
+          "23122306",
+          "27403802",
+          "23576726",
+          "22623275"
+        ]
+      },
+      {
+        "question_id": "914",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "retrieval_ms": 925.676876000125,
+        "e2e_ms": null,
+        "rss_mib": 751.30859375,
+        "returned": 5,
+        "ranking": [
+          "20554003",
+          "3203590",
+          "12956194",
+          "31272411",
+          "12670680"
+        ]
+      },
+      {
+        "question_id": "922",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 1007.9941619999317,
+        "e2e_ms": null,
+        "rss_mib": 751.34375,
+        "returned": 5,
+        "ranking": [
+          "17077004",
+          "11230569",
+          "5137019"
+        ]
+      },
+      {
+        "question_id": "971",
+        "precision": 0.8,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 945.3743009999016,
+        "e2e_ms": null,
+        "rss_mib": 751.35546875,
+        "returned": 5,
+        "ranking": [
+          "9764256",
+          "46695481",
+          "27873158",
+          "28617573"
+        ]
+      },
+      {
+        "question_id": "982",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 979.5341120000103,
+        "e2e_ms": null,
+        "rss_mib": 751.40234375,
+        "returned": 2,
+        "ranking": [
+          "2988714",
+          "24737389"
+        ]
+      },
+      {
+        "question_id": "985",
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "retrieval_ms": 940.2481849999731,
+        "e2e_ms": null,
+        "rss_mib": 751.421875,
+        "returned": 5,
+        "ranking": [
+          "6828370",
+          "2356950",
+          "9159495",
+          "32324430"
+        ]
+      }
+    ]
+  },
+  "optimization": null
+}

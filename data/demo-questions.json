@@ -1,0 +1,20 @@
+[
+  {"id":"d01","question":"How long are daily database snapshots retained?","relevant":{"backup-policy.md#1":1},"reference":"Daily database snapshots are retained for 35 days."},
+  {"id":"d02","question":"How often is the database restore exercise run?","relevant":{"backup-policy.md#2":1},"reference":"The data reliability team runs a database restore exercise every quarter."},
+  {"id":"d03","question":"What is the acknowledgement deadline for a P1 incident?","relevant":{"incident-response.md#1":1},"reference":"A P1 incident must be acknowledged within five minutes of the initial page."},
+  {"id":"d04","question":"How frequently are status page updates published during a P1 incident?","relevant":{"incident-response.md#2":1},"reference":"During a P1 incident, publish status page updates every 30 minutes until recovery."},
+  {"id":"d05","question":"What percentage of traffic goes to the standard canary rollout, and for how long?","relevant":{"change-management.md#1":1},"reference":"The standard canary rollout sends 10 percent of traffic to the new version for 20 minutes."},
+  {"id":"d06","question":"What critical error rate triggers a canary rollback?","relevant":{"change-management.md#2":1},"reference":"Roll back the canary rollout if the critical error rate exceeds two percent for five consecutive minutes."},
+  {"id":"d07","question":"How long do quarterly access reviews have to close?","relevant":{"access-review.md#2":1},"reference":"Quarterly access reviews must close within 14 calendar days after the campaign opens."},
+  {"id":"d08","question":"What happens to unanswered access grants at the end of a campaign?","relevant":{"access-review.md#3":1},"reference":"Unanswered access grants are suspended at the end of the campaign."},
+  {"id":"d09","question":"How long are application logs retained?","relevant":{"observability.md#2":1},"reference":"Application logs are retained for 21 days."},
+  {"id":"d10","question":"When does the API latency alert fire?","relevant":{"observability.md#3":1},"reference":"The API latency alert fires when P95 exceeds 750 milliseconds for ten consecutive minutes."},
+  {"id":"d11","question":"How long before temporary customer data exports expire?","relevant":{"data-lifecycle.md#1":1},"reference":"Temporary customer data exports expire after 72 hours."},
+  {"id":"d12","question":"What verifies a customer deletion request?","relevant":{"data-lifecycle.md#2":1},"reference":"A customer deletion request is verified by matching its ticket ID with a signed deletion receipt."},
+  {"id":"d13","question":"What tests must a release candidate pass before entering production?","relevant":{"release-checklist.md#1":1},"reference":"A release candidate must pass the API smoke tests before it can enter production."},
+  {"id":"d14","question":"When does the deployment freeze begin?","relevant":{"release-checklist.md#2":1},"reference":"The deployment freeze begins at 16:00 UTC on the last business day of each month."},
+  {"id":"d15","question":"What dependencies does a readiness probe check?","relevant":{"service-onboarding.md#2":1},"reference":"The readiness probe checks availability of required dependencies."},
+  {"id":"d16","question":"What peak traffic threshold requires a capacity review?","relevant":{"service-onboarding.md#3":1},"reference":"A capacity review is required when peak traffic exceeds 70 percent of tested throughput."},
+  {"id":"d17","question":"Who designed the engine of the first passenger jet?","relevant":{}},
+  {"id":"d18","question":"What is the standard ammonia concentration in Saturn's atmosphere?","relevant":{}}
+]

@@ -1,0 +1,6 @@
+[
+  "How long are daily database snapshots retained?",
+  "What critical error rate triggers a canary rollback?",
+  "What percentage of traffic goes to the standard canary rollout, and for how long?",
+  "How frequently are status page updates published during a P1 incident?"
+]
